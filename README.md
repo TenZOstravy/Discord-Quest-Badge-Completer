@@ -1,6 +1,6 @@
 # Discord Quest Badge Completer
 
-A lightweight Windows desktop app that helps you complete **Discord Quests** and earn the Quest Badge **without downloading or installing the actual games**.
+A lightweight Windows desktop app that helps you complete **Discord Quests Badge** and earn the Quest Badge **without downloading or installing the actual games**.
 
 It comes with **100 Discord-verified Windows games preloaded**. Launch any game manually, or use **Run All** to walk through all 100 automatically while showing live progress and an estimated time remaining.
 
