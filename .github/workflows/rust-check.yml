@@ -1,0 +1,112 @@
+name: Checks
+
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - '**/*.rs'
+      - '**/Cargo.toml'
+      - 'src/**'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-tauri:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: 'windows-latest'
+            args: ''
+            x-target: 'win32-x64'
+
+    runs-on: ${{ matrix.platform }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        name: Install pnpm
+        with:
+          run_install: false
+
+      - name: setup node
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: 'pnpm'
+
+      - name: install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable
+
+      - name: Cache Cargo registry
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/registry
+          key: ${{ runner.os }}-cargo-registry-${{ hashFiles('**/Cargo.lock') }}
+          restore-keys: ${{ runner.os }}-cargo-registry-
+
+      - name: Cache Cargo index
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/git
+          key: ${{ runner.os }}-cargo-index-${{ hashFiles('**/Cargo.lock') }}
+          restore-keys: ${{ runner.os }}-cargo-index-
+
+      # Optional: refresh gamelist when a GAME_LIST_URL secret is configured.
+      # Otherwise the bundled src/assets/gamelist.json is used as-is.
+      - name: Refresh game list (optional)
+        shell: bash
+        env:
+          GAME_LIST_URL: ${{ secrets.GAME_LIST_URL }}
+        run: |
+          if [ -n "$GAME_LIST_URL" ]; then
+            curl -fsSL -o src/assets/gamelist.json "$GAME_LIST_URL"
+          else
+            echo "GAME_LIST_URL secret not set; using bundled game list."
+          fi
+
+      # Build the dummy runner (src-win) and place it where Tauri bundles it.
+      - name: Build src-win runner
+        if: matrix.platform == 'windows-latest'
+        shell: bash
+        run: pnpm run sync:runner
+
+      - name: Rust cache (Tauri App)
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: './src-tauri -> target'
+
+      - name: install frontend dependencies
+        run: pnpm install
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          args: ${{ matrix.args }}
+
+      - name: Create artifact for release
+        id: create_artifact_for_release
+        uses: actions/upload-artifact@v4
+        with:
+          name: tauri-win-release
+          path: |
+            src-tauri/target/release/discord-quest-badge-completer.exe
+            src-tauri/target/release/bundle/
+            src-tauri/target/release/data/
+
+      - name: Create artifact (debug)
+        id: create_artifact_debug
+        uses: actions/upload-artifact@v4
+        with:
+          name: tauri-win-debug
+          path: |
+            src-tauri/target/debug/discord-quest-badge-completer.exe
+            src-tauri/target/debug/bundle/
+            src-tauri/target/debug/data/

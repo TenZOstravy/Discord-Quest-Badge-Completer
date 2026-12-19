@@ -1,0 +1,1739 @@
+[
+  {
+    "id": "356875221078245376",
+    "name": "Overwatch",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "overwatch.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356875762940379136",
+    "name": "World of Warcraft",
+    "aliases": [
+      "World of Warcraft™"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "_ptr_/wow.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "_beta_/wow.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "_ptr_/wow-64.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "_retail_/wow.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "_beta_/wow-64.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "_retail_/wow-64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356875890958925834",
+    "name": "Hearthstone",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "hearthstone.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356875988589740042",
+    "name": "Dota 2",
+    "aliases": [
+      "DOTA 2"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "dota2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356876590342340608",
+    "name": "Rainbow Six Siege",
+    "aliases": [
+      "Tom Clancy's Rainbow Six Siege",
+      "Tom Clancy's Rainbow Six? Siege"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "rainbowsix.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "rainbowsix_be.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "rainbowsixgame.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "tom clancy's rainbow six siege/rainbowsix.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "tom clancy's rainbow six siege/rainbowsix_vulkan.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356877880938070016",
+    "name": "Rocket League",
+    "aliases": [
+      "Rocket League"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "rocketleague.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356878860190613504",
+    "name": "Heroes of the Storm",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "heroesofthestorm.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "heroes of the storm.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "heroesofthestorm_x64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356879032584896512",
+    "name": "Garry's Mod",
+    "aliases": [
+      "Garry's Mod"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "hl2.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "bin/gmad.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "win64/gmod.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "garrysmod/hl2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356881342321000448",
+    "name": "Z1: Battle Royale",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "h1z1 king of the kill/h1z1.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356887282982191114",
+    "name": "ARK: Survival Evolved",
+    "aliases": [
+      "ARK: Survival Evolved"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "shootergame.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "shootergame_be.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "win64/shootergame_be.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "win64/shootergameserver.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356888453796986880",
+    "name": "Path of Exile",
+    "aliases": [
+      "Path of Exile"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "poe/pathofexile.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "path of exile/pathofexile.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "pathofexile/pathofexileegs.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "path of exile/pathofexile_x64.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "path of exile/pathofexilesteam.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "path of exile taiwan/pathofexile.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "path of exile/pathofexile_x64steam.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "流亡黯道/pathofexilesteam.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356888577310851072",
+    "name": "Team Fortress 2",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "hl2tf.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356889262362329098",
+    "name": "FINAL FANTASY XIV ONLINE",
+    "aliases": [
+      "FINAL FANTASY XIV - A Realm Reborn"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "ffxiv.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "ffxiv_dx11.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "boot/ffxivboot.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356942674672091136",
+    "name": "Geometry Dash",
+    "aliases": [
+      "Geometry Dash"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "geometrydash.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "geometry dash/geometrydash.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356943187589201930",
+    "name": "Dolphin",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "dolphin.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356944273133928458",
+    "name": "Brawlhalla",
+    "aliases": [
+      "Brawlhalla"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "brawlhalla.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "brawlhalla/brawlhalla.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "brawlhalla/brawlhallagame.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356953358952562688",
+    "name": "The Walking Dead",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "walkingdead101.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356953520278339584",
+    "name": "Sonic Mania",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "sonicmania.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356954034701205504",
+    "name": "Golf With Your Friends",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "golf with your friends.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356954111901433856",
+    "name": "Cities: Skylines",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "cities.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356954176338788352",
+    "name": "Arma 3",
+    "aliases": [
+      "Arma 3"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "arma3.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "arma 3/arma3_x64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "356954277803065354",
+    "name": "Left 4 Dead 2",
+    "aliases": [
+      "Left 4 Dead 2"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "left4dead2.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "left 4 dead 2/left4dead2.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "bin/l4d2_workshop_manager.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "357606193918771210",
+    "name": "Project 64",
+    "aliases": [
+      "Project64 1.6",
+      "Project64 version 2.3.2.202"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "project64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "357606832899883008",
+    "name": "RuneScape",
+    "aliases": [
+      "Old School RuneScape",
+      "RuneScape 3",
+      "RuneScape Launcher 2.2.4"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "osbuddy.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "osbuddy64.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "runescape.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "swiftkit-rs.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "jagexcache/jagexlauncher/bin/jagexlauncher.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "357607133254254632",
+    "name": "Dead by Daylight",
+    "aliases": [
+      "Dead by Daylight"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "deadbydaylight-egs-shipping.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "deadbydaylight-win64-shipping.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": true,
+        "name": "deadbydaylight.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": true,
+        "name": "dead by daylight/deadbydaylight.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "357607478105604096",
+    "name": "War Thunder",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "aces.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358417041981571082",
+    "name": "Battlefield 1",
+    "aliases": [
+      "Battlefield™ 1"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "bf1.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358420454764969994",
+    "name": "The Binding of Isaac: Rebirth",
+    "aliases": [
+      "The Binding of Isaac: Rebirth"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "isaac-ng.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "roomeditor/roomeditor.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "isaacitempooleditor/itempooleditor.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "isaacanimationeditor/isaacanimationeditor.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358421399670358026",
+    "name": "Black Squad",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "steam/steamapps/common/black squad/binaries/win32/steamlauncher.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358421573071536128",
+    "name": "HIVESWAP: Act 1",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "hiveswap-act1.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358421669603311616",
+    "name": "Hearts of Iron IV",
+    "aliases": [
+      "Hearts of Iron IV"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "hoi4.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "hearts of iron iv/hoi4.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358421781398421514",
+    "name": "Blade & Soul",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "playbns.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "bns/bin64/client.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358421904601776138",
+    "name": "Sid Meier's Civilization V",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "civilizationv_dx11.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358422012990849024",
+    "name": "SMITE",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "smite.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "smiteeac.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358422126602223616",
+    "name": "Factorio",
+    "aliases": [
+      "Factorio: Space Age"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "factorio.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358425751197974528",
+    "name": "Diablo III",
+    "aliases": [
+      "Diablo 3",
+      "디아블로 III"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "diablo iii.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "diablo iii64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "358425800766128128",
+    "name": "StarCraft II: Battle Chest",
+    "aliases": [
+      "Starcraft 2",
+      "Starcraft II"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "sc2.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "sc2_x64.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "starcraft ii.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359507724196773888",
+    "name": "The Elder Scrolls V: Skyrim",
+    "aliases": [
+      "Skyrim",
+      "Skyrim - Legendary Edition"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "tesv.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "tesv_original.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "skyrimlauncher.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "skyrim special edition/skyrimselauncher.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359507798930751488",
+    "name": "Tom Clancy's The Division",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "thedivision.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "the division.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359508004078616586",
+    "name": "Don't Starve Together",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "don't starve together/bin/dontstarve.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "don't starve together/bin/dontstarve_steam.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359508342571401216",
+    "name": "ShellShock Live",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "shellshocklive.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359508404034600990",
+    "name": "Space Engineers",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "spaceengineers.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359508941782122496",
+    "name": "Portal 2",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "portal2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359509007423242240",
+    "name": "The Sims 4",
+    "aliases": [
+      "The Sims™ 4"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "ts4.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "ts4_x64.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "ts4_dx9_x64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359509332490059776",
+    "name": "Call of Duty: Black Ops III",
+    "aliases": [
+      "Call of Duty: Black Ops III"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "blackops3.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "call of duty black ops iii/boiii.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359509387670192128",
+    "name": "Stardew Valley",
+    "aliases": [
+      "Stardew Valley"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "stardew valley.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "stardew valley/stardew valley.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359509500199436288",
+    "name": "DARK SOULS III",
+    "aliases": [
+      "DARK SOULS III",
+      "DARK SOULS™ III",
+      "Dark Souls III"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "darksoulsiii.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "game/darksoulsiii.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359509666876751872",
+    "name": "Counter-Strike: Source",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "counter-strike source/hl2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359509759642042378",
+    "name": "Fallout 4",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "fallout4.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359509858728542208",
+    "name": "Fallout: New Vegas",
+    "aliases": [
+      "Fallout New Vegas"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "falloutnv.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359510095811444736",
+    "name": "MapleStory",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "maple/maplestory.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "maplestory/maplestory.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "maplestory/appdata/maplestory.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359510249486417920",
+    "name": "The Witcher 3: Wild Hunt",
+    "aliases": [
+      "The Witcher 3",
+      "The Witcher 3: Wild Hunt - Game of the Year Edition"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "witcher3.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359510373361254400",
+    "name": "Half-Life 2",
+    "aliases": [
+      "HλLF-LIFE²"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "hl2hl2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359510680459673610",
+    "name": "Battlefield 4",
+    "aliases": [
+      "Battlefield 4™",
+      "Battlefield 4™ (64 bit)",
+      "Battlefiled 4 CTE"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "bf4.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "bf4cte.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359510740878491658",
+    "name": "XCOM 2",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "xcom2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359511228445491200",
+    "name": "Guild Wars 2",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "gw2.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "gw2-64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "359801269008859136",
+    "name": "The Elder Scrolls V: Skyrim - Special Edition",
+    "aliases": [
+      "The Elder Scrolls V Skyrim Special Edition",
+      "The Elder Scrolls V: Skyrim Special Edition"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "skyrim special edition/skyrimse.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363408634568376320",
+    "name": "Outlast",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "olgame.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363408709495291934",
+    "name": "Depth",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "depthgame.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363408834095742976",
+    "name": "Tabletop Simulator",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "tabletop simulator.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363408909962182683",
+    "name": "Stellaris",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "stellaris.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409000399634432",
+    "name": "Trove",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "trove.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "trove/glyphclientapp.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409129643180032",
+    "name": "Gang Beasts",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "gang beasts.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409179668512788",
+    "name": "The Forest",
+    "aliases": [
+      "The Forest"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "theforest.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "the forest/theforestvr.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409417632481280",
+    "name": "Europa Universalis IV",
+    "aliases": [
+      "Europa Universalis 4"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "eu4.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409453699170304",
+    "name": "Town of Salem",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "townofsalem.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409532480913408",
+    "name": "Robocraft",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "robocraft.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "robocraftclient.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409575321403402",
+    "name": "Golf It!",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "golfit-win64-shipping.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409615620407316",
+    "name": "Shadowverse",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "shadowverse.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409643973771264",
+    "name": "7 Days to Die",
+    "aliases": [
+      "7 Days To Die"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "7daystodie.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": true,
+        "name": "7daystodie_eac.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409749175173120",
+    "name": "Killing Floor 2",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "kfgame.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409793119158272",
+    "name": "StarCraft",
+    "aliases": [
+      "Starcraft"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "starcraft.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363409849859571722",
+    "name": "UNDERTALE",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "undertale.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363411278527594516",
+    "name": "Business Tour - Online Multiplayer Board Game",
+    "aliases": [
+      "Business Tour - Online Multiplayer Board Game"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "businesstour.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "business tour/businesstour.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363411364552638464",
+    "name": "Fallout Shelter",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "falloutshelter.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363411395854991400",
+    "name": "Slime Rancher",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "slimerancher.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363411421553360896",
+    "name": "Last Man Standing",
+    "aliases": [
+      "Last Man Standing"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "lms.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363411468441354240",
+    "name": "Titanfall 2",
+    "aliases": [
+      "Titanfall™ 2"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "titanfall2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412167934083072",
+    "name": "Star Wars Battlefront",
+    "aliases": [
+      "STAR WARS Battlefront",
+      "STAR WARS™ Battlefront™",
+      "Star Wars Battlefront"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "starwarsbattlefront.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412302998929418",
+    "name": "Mount & Blade: Warband",
+    "aliases": [
+      "Mount & Blade: Warband"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "wse/wseloader.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "mountblade warband/binkplay.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "mountblade warband/mb_warband.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "mountblade warband/battlesizer.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "mountblade warband/mb_warband_old.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412489599188992",
+    "name": "Star Wars: The Old Republic",
+    "aliases": [
+      "STAR WARS™: The Old Republic™",
+      "Star Wars: The Old Republic"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "swtor.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412528308682752",
+    "name": "PlanetSide 2",
+    "aliases": [
+      "Planetside 2"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "planetside2_x64.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "planetside2_x86.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412675650125825",
+    "name": "Psychonauts",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "psychonauts.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412728888557568",
+    "name": "Call of Duty: World at War",
+    "aliases": [
+      "Call of Duty: World at War"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "codwaw.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "codwawmp.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "installers/pbsvc.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412799117852672",
+    "name": "Crossout Remastered",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "crossout.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "crossout-d3d9.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363412841862266880",
+    "name": "Dofus",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "dofus.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413176605212682",
+    "name": "Comedy Night",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "comedy night.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413202090065920",
+    "name": "Enter the Gungeon",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "enter the gungeon/etg.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413225578037248",
+    "name": "Elite: Dangerous",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "elitedangerous.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "elitedangerous32.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "elitedangerous64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413310474813450",
+    "name": "Wizard101",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "wizard101.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "wizardgraphicalclient.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413365667921930",
+    "name": "AdVenture Capitalist",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "adventure-capitalist.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413389021675530",
+    "name": "Age of Empires II: HD Edition",
+    "aliases": [
+      "Age of Empires II",
+      "Age of Empires II: The Conquerors"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "aok hd.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "age2_x1.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "empires2.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413402300710912",
+    "name": "EVE Online",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "exefile.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": true,
+        "name": "evelauncher.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413452976553984",
+    "name": "Heat Signature",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "heat_signature.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413465584500737",
+    "name": "RimWorld",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "rimworldwin.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "rimworld914win.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413743335374859",
+    "name": "BeamNG.drive",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "beamng.drive.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "beamng.drive.x64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413834301571072",
+    "name": "Sid Meier's Civilization VI",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "civilizationvi.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413894602948608",
+    "name": "The Elder Scrolls Online",
+    "aliases": [
+      "The Elder Scrolls Online: Tamriel Unlimited"
+    ],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "bethesda.net_launcher.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "launcher/bethesda.net_launcher.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "game/client/eso.exe",
+        "os": "win32"
+      },
+      {
+        "is_launcher": false,
+        "name": "game/client/eso64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363413961967927306",
+    "name": "DOOM",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "doomx64.exe",
+        "os": "win32"
+      }
+    ]
+  },
+  {
+    "id": "363414030188150801",
+    "name": "FTL: Faster Than Light",
+    "aliases": [],
+    "executables": [
+      {
+        "is_launcher": false,
+        "name": "ftlgame.exe",
+        "os": "win32"
+      }
+    ]
+  }
+]
