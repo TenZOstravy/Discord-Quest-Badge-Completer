@@ -11,7 +11,7 @@ It comes with **100 Discord-verified Windows games preloaded**. Launch any game 
 ## 📥 Download & Install (Windows)
 
 1. Open the [**Releases**](https://github.com/TenZOstravy/discord-quest-badge-completer/releases/latest) page.
-2. Download **`Discord Quest Badge Completer_25.4.18_x64-setup.exe`** (NSIS installer).
+2. Download **[`Discord.Quest.Badge.Completer_25.4.18_x64-setup.exe`](https://github.com/TenZOstravy/discord-quest-badge-completer/releases/latest/download/Discord.Quest.Badge.Completer_25.4.18_x64-setup.exe)** (NSIS installer — direct download).
 3. Run it and follow the installer.
 
 The installer is self-contained for the app itself: it includes the main application **and** the bundled dummy game runner (`data/src-win.exe`), so it also works on a fresh Windows PC.
